@@ -1,0 +1,40 @@
+# Project data and generated analysis outputs
+/data/
+/metadata/
+/results/
+/logs/
+
+# Sequencing data and serialized analysis objects saved outside those folders
+*.h5
+*.h5ad
+*.hdf5
+*.loom
+*.mtx
+*.mtx.gz
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.cram
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.[Rr][Dd][Ss]
+*.[Rr][Dd][Aa]
+*.RData
+
+# Local notebook and R session files
+.ipynb_checkpoints/
+.Rhistory
+.Ruserdata
+.Rproj.user/
+.Renviron
+.DS_Store
+
+# Local renv libraries and caches
+/renv/library/
+/renv/staging/
+/renv/cache/
+/renv/sandbox/
